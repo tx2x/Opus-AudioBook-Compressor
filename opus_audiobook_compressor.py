@@ -114,7 +114,8 @@ class Preset:
 PRESETS: List[Preset] = [
     Preset("Maximum",   96, "Near-lossless voice; best for dramatised books with music/effects",
            application="audio"),
-    Preset("High",      64, "Excellent voice quality (recommended default)"),
+    Preset("High",      64, "Excellent voice quality (recommended default)",
+           application="audio"),
     Preset("Balanced",  48, "Very good voice quality, ~25% smaller than High"),
     Preset("Compact",   32, "Good voice quality, half the size of High",
            frame_duration=40),
