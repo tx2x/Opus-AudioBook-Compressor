@@ -88,7 +88,7 @@ FFmpeg is looked up in this order: `--ffmpeg` argument → next to the script (`
 | # | Name | Bitrate | Mode | Best for |
 |---|---|---|---|---|
 | 1 | Maximum | 96 kbps | mono, VBR, `audio` | Dramatised books with music / sound effects |
-| 2 | **High** *(default)* | 64 kbps | mono, VBR, `voice` | Excellent voice quality – equivalent to the usual "Opus · Voice · VBR · Mono · 64 kbps" |
+| 2 | **High** *(default)* | 64 kbps | mono, VBR, `audio` | Excellent voice quality |
 | 3 | Balanced | 48 kbps | mono, VBR, `voice` | Very good quality, ~25 % smaller |
 | 4 | Compact | 32 kbps | mono, VBR, `voice`, 40 ms frames | Clean narration, half the size of High |
 | 5 | Tiny | 24 kbps | mono, VBR, `voice`, 60 ms frames | Maximum space saving for clean speech |
