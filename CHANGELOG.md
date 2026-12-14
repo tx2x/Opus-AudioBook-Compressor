@@ -3,6 +3,21 @@
 All notable changes to **Opus AudioBook Compressor** are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.1.3] - 2026-12-14
+
+### Added
+
+- Added "High V" (default) and "High A" presets.
+
+| # | Name | Bitrate | Mode | Best for |
+|---|---|---|---|---|
+| 2 | **High V** *(default)* | 64 kbps | mono, VBR, `voice` | Excellent voice quality, high efficiency |
+| 3 | **High A** | 64 kbps | mono, VBR, `audio` | Excellent voice quality and good effects, avg bitrate > High V |
+
+## [1.1.2] - 2026-12-11
+
+- Opus 64k preset mode is set to 'audio' instead of 'voice'. At a 64k bitrate, the 'voice' preset sounds worse.
+
 ## [1.1.1] - 2026-11-23
 
 ### Fixed
