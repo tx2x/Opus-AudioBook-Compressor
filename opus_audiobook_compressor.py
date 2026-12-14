@@ -115,7 +115,7 @@ PRESETS: List[Preset] = [
     Preset("Maximum",   96, "Near-lossless voice; best for dramatised books with music/effects",
            application="audio"),
     Preset("High V",    64, "Excellent voice quality, high efficiency"),
-    Preset("High A",    64, "Excellent voice quality and good effects, bitrate > High V ", application="audio"),
+    Preset("High A",    64, "Excellent voice quality and good effects, avg bitrate > High V ", application="audio"),
     Preset("Balanced",  48, "Very good voice quality, ~25% smaller than High V"),
     Preset("Compact",   32, "Good voice quality, half the size of High V",
            frame_duration=40),
